@@ -1,0 +1,37 @@
+[
+  {
+    "queried_id": "https://openalex.org/W2545625743",
+    "ok": false,
+    "exit_code": 1
+  },
+  {
+    "queried_id": "https://openalex.org/W2949847915",
+    "ok": false,
+    "exit_code": 1
+  },
+  {
+    "queried_id": "https://openalex.org/W2951008357",
+    "ok": false,
+    "exit_code": 1
+  },
+  {
+    "queried_id": "https://openalex.org/W2952339051",
+    "ok": false,
+    "exit_code": 1
+  },
+  {
+    "queried_id": "https://openalex.org/W2962784628",
+    "ok": false,
+    "exit_code": 1
+  },
+  {
+    "queried_id": "https://openalex.org/W2963069010",
+    "ok": false,
+    "exit_code": 1
+  },
+  {
+    "queried_id": "https://openalex.org/W2964308564",
+    "ok": false,
+    "exit_code": 1
+  }
+]

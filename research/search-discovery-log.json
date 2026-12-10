@@ -1,0 +1,339 @@
+{
+  "date": "2026-10-11",
+  "method": "Tavily Research authentication failure; Tavily Advanced Search + GitHub primary-source audit + Skills index cross-check",
+  "tavily_batches": [
+    {
+      "file": "paper-skills-search-0.json",
+      "query": "SKILL.md paper-search",
+      "urls": [
+        "https://github.com/fcakyon/claude-codex-settings/blob/main/plugins/paper-search-tools/skills/paper-search-usage/SKILL.md",
+        "https://github.com/openags/paper-search-mcp/blob/main/claude-code/SKILL.md",
+        "https://github.com/findalexli/ai-scientist-v3/blob/main/.claude/skills/search-papers/SKILL.md",
+        "https://github.com/k-dense-ai/scientific-agent-skills/blob/main/skills/paper-lookup/SKILL.md",
+        "https://github.com/O0000-code/paper-search-pro",
+        "https://github.com/openags/paper-search-mcp",
+        "https://github.com/lishix520/academic-paper-skills/blob/main/strategist/SKILL.md",
+        "https://github.com/OpenRaiser/NanoResearch/blob/main/skills/vendor-ai-research/0-autoresearch-skill/SKILL.md",
+        "https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/literature-review/SKILL.md?plain=1",
+        "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/research-lookup/SKILL.md",
+        "https://github.com/ykdojo/paper-search",
+        "https://github.com/claude-office-skills/skills/blob/main/web-search/SKILL.md",
+        "https://github.com/k-dense-ai/scientific-agent-skills/blob/main/skills/literature-review/SKILL.md",
+        "https://github.com/ndpvt-web/arxiv-claude-skills/blob/master/skills/comprehensive-evaluation-software-engineering/SKILL.md",
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/paper-plan/SKILL.md"
+      ]
+    },
+    {
+      "file": "paper-skills-search-1.json",
+      "query": "SKILL.md systematic-literature-review",
+      "urls": [
+        "https://github.com/bytedance/deer-flow/blob/main/skills/public/systematic-literature-review/SKILL.md",
+        "https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/literature-review/SKILL.md",
+        "https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/literature-review/SKILL.md?plain=1",
+        "https://github.com/affaan-m/everything-claude-code/blob/main/skills/scientific-thinking-literature-review/SKILL.md",
+        "https://github.com/k-dense-ai/scientific-agent-skills/blob/main/skills/literature-review/SKILL.md",
+        "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills/blob/main/skills/04-K-Dense-AI-claude-scientific-writer/literature-review/SKILL.md",
+        "https://github.com/borghei/Claude-Skills/blob/main/research/litreview/SKILL.md",
+        "https://github.com/mkurman/zorai/blob/main/skills/scientific-skills/literature-review/SKILL.md",
+        "https://github.com/collaborative-deep-research/agent-papers-cli/blob/main/.claude/skills/literature-review/SKILL.md",
+        "https://github.com/jaechang-hits/sciagent-skills/blob/main/skills/scientific-writing/literature-review/SKILL.md",
+        "https://github.com/keemanxp/slr-prisma",
+        "https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/scholar-evaluation/SKILL.md?plain=1",
+        "https://github.com/Imbad0202/academic-research-skills/blob/main/deep-research/SKILL.md",
+        "https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/literature-review/assets/review_template.md?plain=1",
+        "https://github.com/K-Dense-AI/claude-scientific-writer/blob/main/docs/SKILLS.md"
+      ]
+    },
+    {
+      "file": "paper-skills-search-10.json",
+      "query": "literature paper academic scholar citation",
+      "urls": [
+        "https://www.skills.sh/lylll9436/paper-polish-workflow-skill/ppw:literature",
+        "https://www.skills.sh/site/modelscope.cn/semantic-scholar-search",
+        "https://www.skills.sh/galaxy-dawn/claude-scholar/citation-verification",
+        "https://www.skills.sh/wentorai/research-plugins/google-scholar-guide",
+        "https://www.skills.sh/smithery/ai/benchflow-ai-citation-management",
+        "https://www.skills.sh/allenai/asta-plugins/semantic-scholar",
+        "https://www.skills.sh/jimliu/science-skills/literature-review",
+        "https://www.skills.sh/leonchaox/qinyan-academic-skills",
+        "https://www.skills.sh/wentorai/research-plugins",
+        "https://www.skills.sh/crazymsn/academic-skills",
+        "https://www.skills.sh/xwang20/semanticscholar-mcp-server/scholarqa-research",
+        "https://www.skills.sh/galaxy-dawn/claude-scholar",
+        "https://www.skills.sh/h4vzz/awesome-ai-agent-skills/literature-review",
+        "https://www.skills.sh/site/skills.volces.com/deep-research-strategy",
+        "https://www.skills.sh/firecrawl/ai-research-skills/ml-paper-writing"
+      ]
+    },
+    {
+      "file": "paper-skills-search-11.json",
+      "query": "SKILL.md prior-art-search OR lit-search OR literature-radar",
+      "urls": [
+        "https://github.com/ThomasMoreAI/legal-skills-open/blob/main/general/ip/skills/search-prior-art-pjt222/SKILL.md",
+        "https://github.com/flowleap-ai/flowleap-plugins/blob/main/plugins/flowleap/skills/recipe-prior-art-search/SKILL.md",
+        "https://github.com/RobThePCGuy/Claude-Patent-Creator/blob/main/skills/prior-art-search/SKILL.md",
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/prior-art-search/SKILL.md",
+        "https://github.com/meleantonio/awesome-econ-ai-stuff/blob/main/_skills/literature/lit-review-assistant/SKILL.md",
+        "https://github.com/rhowardstone/Claude-Code-Scientist/blob/main/.claude/skills/literature-search/SKILL.md",
+        "https://github.com/majiayu000/claude-skill-registry/blob/main/skills/development/prior-art-search/SKILL.md",
+        "https://github.com/borghei/Claude-Skills/blob/main/research/patent/SKILL.md",
+        "https://github.com/companion-inc/feynman/blob/main/skills/literature-review/SKILL.md",
+        "https://github.com/mickpletcher/AI-Skills/blob/main/claude/skills/patentforge-provisional/SKILL.md",
+        "https://github.com/luwill/research-skills/blob/main/README.md",
+        "https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills/blob/main/skills/patents-search/SKILL.md",
+        "https://github.com/Flan246/dsh-lit-search",
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/docs/SKILLS_CATALOG.md",
+        "https://github.com/HuangXinzhe/cn-patent-drafting/blob/main/SKILL.md"
+      ]
+    },
+    {
+      "file": "paper-skills-search-12.json",
+      "query": "SKILL.md 文献收集 OR 论文下载 OR 文献下载",
+      "urls": [
+        "https://github.com/Lucaswangzcx/literature-downloader-skill/blob/main/SKILL.md",
+        "https://github.com/Lucaswangzcx/literature-downloader-skill",
+        "https://github.com/Iayce/paperdown2md/blob/main/SKILL.md",
+        "https://github.com/Jinze-Lee/codex-skills-workbench/blob/main/skills/keyword-literature-download/README.md",
+        "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills/blob/main/skills/36-taoyunudt-literature-review-skill/SKILL.md",
+        "https://github.com/xstongxue/best-skills/blob/main/skills/paper-write/SKILL.md",
+        "https://github.com/cookjohn/cnki-skills",
+        "https://github.com/LiYu0524/Auto-Reasearch-Skills/blob/main/SKILL.md",
+        "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills/blob/main/docs/02-%E6%96%87%E7%8C%AE%E6%A3%80%E7%B4%A2%E4%B8%8E%E7%BB%BC%E8%BF%B0.md",
+        "https://github.com/datawhalechina/hello-claw/blob/main/docs/cn/university/paper-assistant/index.md",
+        "https://github.com/brycewang-stanford/Auto-Research-Skills/blob/main/README.md",
+        "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills/blob/main/docs/01-%E9%80%89%E9%A2%98%E4%B8%8E%E7%A0%94%E7%A9%B6%E8%AE%BE%E8%AE%A1.md",
+        "https://github.com/Imbad0202/academic-research-skills/blob/main/README.zh-TW.md",
+        "https://github.com/HughYau/AcademicForge",
+        "https://github.com/huangkiki/dailypaper-skills"
+      ]
+    },
+    {
+      "file": "paper-skills-search-13.json",
+      "query": "SKILL.md SSRN OR NBER search",
+      "urls": [
+        "https://github.com/HardyHaoranLiu/professor-search-skill/blob/main/SKILL.md",
+        "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills/blob/main/docs/SKILL_CATALOG.md",
+        "https://github.com/brycewang-stanford/AER-Skills/blob/main/skills/aer-literature/SKILL.md",
+        "https://github.com/brycewang-stanford/AER-Skills/blob/main/skills/aer-topic-selection/SKILL.md",
+        "https://github.com/marciob/skill-research-papers",
+        "https://github.com/openags/paper-search-mcp/blob/main/claude-code/SKILL.md",
+        "https://github.com/SepineTam/nber-cli/blob/master/docs/en/development.md",
+        "https://github.com/sepinetam/nber-cli/blob/master/plugins/nber-cli/skills/NBER-CLI/SKILL.md",
+        "https://github.com/SepineTam/nber-cli/blob/master/docs/en/agents/claude-code.md",
+        "https://github.com/wentorai/research-plugins/blob/main/skills/domains/social-science/SKILL.md",
+        "https://github.com/SepineTam/nber-cli/blob/master/docs/en/agents/index.md",
+        "https://github.com/roohe/agentic-super-skills/blob/master/skills_library/alterlab-social-science-methods/SKILL.md",
+        "https://github.com/edwinhu/workflows/blob/main/skills/research/SKILL.md",
+        "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills/blob/main/README-en.md",
+        "https://github.com/majiayu000/claude-skill-registry/blob/main/skills/productivity/deep-research-chris1220-cmd-deep-research-skill-20/SKILL.md"
+      ]
+    },
+    {
+      "file": "paper-skills-search-14.json",
+      "query": "SKILL.md citation snowball script",
+      "urls": [
+        "https://github.com/TobiasBlask/open-paper-machine/blob/main/skills/literature-engine/SKILL.md",
+        "https://github.com/TobiasBlask/open-paper-machine/blob/main/skills/positioning-engine/SKILL.md",
+        "https://github.com/k-dense-ai/claude-scientific-writer/blob/main/.claude/skills/citation-management/SKILL.md",
+        "https://github.com/nousresearch/hermes-agent/blob/main/skills/research/grounded-citations/SKILL.md",
+        "https://github.com/tuirk/SLR-Engine/blob/main/skills/slr-engine/SKILL.md",
+        "https://github.com/rlarson94170/tyler_med/blob/main/SKILL.md",
+        "https://github.com/SkillMedev/academic-researcher/blob/main/skills/systematic-review/SKILL.md",
+        "https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/literature-review/SKILL.md?plain=1",
+        "https://github.com/k-dense-ai/scientific-agent-skills/blob/main/skills/peer-review/SKILL.md",
+        "https://github.com/benchflow-ai/skillsbench/blob/main/tasks/citation-check/environment/skills/citation-management/SKILL.md",
+        "https://github.com/CanXiangCC/aminer-open-skill/blob/main/skills/aminer-deep-search/SKILL.md",
+        "https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md",
+        "https://github.com/AITCM/review-ai-skills/blob/main/SKILL.md",
+        "https://github.com/base/base-skills/blob/master/.claude/skills/skill-creator/SKILL.md",
+        "https://github.com/luwill/research-skills/blob/main/README.md"
+      ]
+    },
+    {
+      "file": "paper-skills-search-15.json",
+      "query": "SKILL.md literature Asta",
+      "urls": [
+        "https://github.com/Zaoqu-Liu/ScienceClaw/blob/main/skills/asta-corpus-search/SKILL.md",
+        "https://github.com/Agents365-ai/asta-skill/blob/main/skills/asta-skill/SKILL.md",
+        "https://github.com/maxwellsdm1867/wheeler/issues/83",
+        "https://github.com/O0000-code/awesome-academic-skills",
+        "https://github.com/allenai/agent-baselines",
+        "https://github.com/Cellular-Semantics/SOULCAP_CL_Mapping/blob/main/.claude/skills/citation-traversal/SKILL.md",
+        "https://github.com/Agents365-ai/365-skills",
+        "https://github.com/allenai/asta-plugins",
+        "https://github.com/allenai/asta-bench/blob/main/README.md",
+        "https://github.com/allenai/asta-plugins/blob/main/DEVELOPER.md",
+        "https://github.com/pioz/faker/blob/master/internet.go",
+        "https://github.com/joshwcomeau/words-with-strangers-redux/blob/master/input_words.txt"
+      ]
+    },
+    {
+      "file": "paper-skills-search-2.json",
+      "query": "SKILL.md citation OpenAlex",
+      "urls": [
+        "https://github.com/x-cmd/skill/blob/main/data/k-dense-ai/openalex-database/SKILL.md",
+        "https://github.com/k-dense-ai/scientific-agent-skills/blob/main/skills/paper-lookup/SKILL.md",
+        "https://github.com/bednarjosef/claude-research-skill/blob/main/SKILL.md",
+        "https://github.com/Out-bloodspavin173/openalex-skill",
+        "https://github.com/ZJunCher/openclaw-research-papers-skill",
+        "https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/openalex-database/SKILL.md?plain=1",
+        "https://github.com/ultimatile/citation-survey-skill",
+        "https://github.com/dsebastien/ai-skill-scholar",
+        "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills/blob/main/skills/59-shiquda-openalex-skill/openalex/references/output-formats.md",
+        "https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/literature-review/SKILL.md?plain=1",
+        "https://github.com/oksure/openalex-research-mcp",
+        "https://github.com/lab-dados/labdados-skills/blob/main/plugins/openalex/skills/openalex/SKILL.md",
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/openalex/SKILL.md",
+        "https://github.com/Light0305/Light-skills/blob/master/skills/light-citation/SKILL.md",
+        "https://github.com/topics/citation-analysis?o=desc&s=updated"
+      ]
+    },
+    {
+      "file": "paper-skills-search-3.json",
+      "query": "SKILL.md Zotero download",
+      "urls": [
+        "https://github.com/houfy761-tech/vscode-codex-skill-zotero-mcp-windows/blob/main/SKILL.md",
+        "https://github.com/kerim/zotero-mcp-skill",
+        "https://github.com/fingertap/zotero-skill/blob/main/SKILL.md",
+        "https://github.com/cboulanger/zotero-skills/blob/main/skills/zotero-plugin-basics/SKILL.md",
+        "https://github.com/guoxh/zotero-interface-skill",
+        "https://github.com/Agents365-ai/zotero-dev-rules/blob/main/SKILL.md",
+        "https://github.com/X1AOX1A/Skills/blob/main/skills/zotero-connector/SKILL.md",
+        "https://github.com/cboulanger/zotero-skills",
+        "https://github.com/WenyuChiou/zotero-skills",
+        "https://github.com/czunique/literature-zotero-download-skill/blob/main/SKILL.md",
+        "https://github.com/ppavlidis/skillz/blob/main/skills/zotero-plugin/SKILL.md",
+        "https://github.com/ifree/zotero_skill/blob/master/plugin/INSTALL.md",
+        "https://gist.github.com/NHagar/f94af5bcd562c5f700dfbaaaab2b8779",
+        "https://github.com/urschrei/zotero_search_skill",
+        "https://github.com/dostos/skills-research"
+      ]
+    },
+    {
+      "file": "paper-skills-search-4.json",
+      "query": "SKILL.md arxiv download skill",
+      "urls": [
+        "https://github.com/karpathy/nanochat/blob/master/.claude/skills/read-arxiv-paper/SKILL.md",
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/alphaxiv/SKILL.md",
+        "https://github.com/mjkmain/paper_skills",
+        "https://github.com/openags/paper-search-mcp",
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/arxiv/SKILL.md",
+        "https://github.com/Ray0907/arxiv-research-skill",
+        "https://github.com/NousResearch/hermes-agent/blob/main/skills/research/arxiv/SKILL.md",
+        "https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/literature-review/SKILL.md?plain=1",
+        "https://github.com/yrom/arxiv-paper-translator",
+        "https://github.com/appautomaton/latex-arxiv-SKILL",
+        "https://github.com/k-dense-ai/scientific-agent-skills/blob/main/skills/literature-review/SKILL.md",
+        "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/peer-review/SKILL.md",
+        "https://github.com/k-dense-ai/scientific-agent-skills/blob/main/skills/peer-review/SKILL.md",
+        "https://github.com/ultimatile/arxiv-skills",
+        "https://github.com/dsebastien/ai-skill-arxiv?ref=dsebastien.net"
+      ]
+    },
+    {
+      "file": "paper-skills-search-5.json",
+      "query": "SKILL.md scholar search -arxiv-claude-skills",
+      "urls": [
+        "https://github.com/k-dense-ai/claude-scientific-writer/blob/main/.claude/skills/citation-management/SKILL.md",
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/semantic-scholar/SKILL.md",
+        "https://github.com/cookjohn/gs-skills",
+        "https://github.com/dsebastien/ai-skill-scholar?ref=dsebastien.net",
+        "https://github.com/k-dense-ai/scientific-agent-skills/blob/main/skills/paper-lookup/SKILL.md",
+        "https://github.com/atsyplenkov/scholar-labs-search/blob/master/SKILL.md",
+        "https://github.com/findalexli/ai-scientist-v3/blob/main/.claude/skills/search-papers/SKILL.md",
+        "https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/literature-review/SKILL.md?plain=1",
+        "https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/scholar-evaluation/SKILL.md?plain=1",
+        "https://github.com/JackKuo666/semanticscholar-search-skill",
+        "https://github.com/mjkmain/paper_skills",
+        "https://github.com/O0000-code/paper-search-pro",
+        "https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/literature-review/SKILL.md",
+        "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/research-lit/SKILL.md",
+        "https://github.com/luwill/research-skills/blob/main/README.md"
+      ]
+    },
+    {
+      "file": "paper-skills-search-6.json",
+      "query": "skill 文献 检索",
+      "urls": [
+        "https://github.com/WOWCharlotte/scholar-search-skills/blob/master/SKILL.md",
+        "https://github.com/taoyunudt/literature-review-skill",
+        "https://github.com/li5435945-ship-it/cnki-search-skill",
+        "https://github.com/Jesseovo/PaperCash",
+        "https://github.com/Lucaswangzcx/literature-downloader-skill",
+        "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills/blob/main/docs/02-%E6%96%87%E7%8C%AE%E6%A3%80%E7%B4%A2%E4%B8%8E%E7%BB%BC%E8%BF%B0.md",
+        "https://github.com/YANZHANLIN/literature-review-skill/blob/main/SKILL.md",
+        "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills/blob/main/skills/36-taoyunudt-literature-review-skill/SKILL.md",
+        "https://github.com/stephenlzc/AI-Powered-Literature-Review-Skills",
+        "https://github.com/O0000-code/awesome-academic-skills/blob/main/README.zh-CN.md",
+        "https://github.com/ustc-ai4science/academic-search",
+        "https://github.com/zLanqing/codex-claude-academic-skills",
+        "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+        "https://github.com/kael-odin/awesome-academic-research-skills",
+        "https://github.com/Imbad0202/academic-research-skills/blob/main/README.zh-CN.md"
+      ]
+    },
+    {
+      "file": "paper-skills-search-7.json",
+      "query": "SKILL.md snowball OR citation-tracking OR forward citations",
+      "urls": [
+        "https://github.com/SkillMedev/skills/blob/main/skills/literature-review/SKILL.md",
+        "https://github.com/SkillMedev/academic-researcher/blob/main/skills/literature-review/SKILL.md",
+        "https://github.com/fkguo/nullius/blob/main/skills/deep-literature-review/SKILL.md",
+        "https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/literature-review/SKILL.md?plain=1",
+        "https://github.com/TobiasBlask/open-paper-machine/blob/main/skills/literature-engine/SKILL.md",
+        "https://github.com/k-dense-ai/scientific-agent-skills/blob/main/skills/citation-management/references/google_scholar_search.md",
+        "https://github.com/beita6969/scienceclaw/blob/main/skills/literature-review/SKILL.md",
+        "https://github.com/Fraelis-nerysse/auto-empirical-research-skills/blob/main/skills/16-hsantanna88-clo-author/dot-claude/skills/discover/SKILL.md",
+        "https://github.com/k-dense-ai/scientific-agent-skills",
+        "https://github.com/Imbad0202/academic-research-skills/blob/main/deep-research/SKILL.md",
+        "https://github.com/luwill/research-skills/blob/main/README.md",
+        "https://github.com/ShaishavMaisuria/research-paper-lifecycle-skills/blob/main/skills/literature-review/SKILL.md",
+        "https://github.com/Shalice-in-AIland/claude-language-assessment-research-kit/blob/main/skills/literature-radar/SKILL.md",
+        "https://github.com/agents365-ai/365-skills/blob/main/plugins/scholar-deep-research/skills/scholar-deep-research/SKILL.md",
+        "https://github.com/yogsoth-ai/de-anthropocentric-research-engine/blob/main/skills/citation-chaining/SKILL.md"
+      ]
+    },
+    {
+      "file": "paper-skills-search-8.json",
+      "query": "SKILL.md PubMed search -claude-code-templates",
+      "urls": [
+        "https://github.com/masa061580/pubmed-skill",
+        "https://github.com/JackKuo666/pubmed-search-skill",
+        "https://github.com/cookjohn/pm-skills",
+        "https://github.com/gexijin/vibe/blob/main/.claude/skills/medical-research/SKILL.md",
+        "https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills/blob/main/skills/pubmed-search/SKILL.md",
+        "https://github.com/FFFold/PubMed-SKILL",
+        "https://gist.github.com/unreading/f58fe1efeb72cd7cbf265bdd7bc5ac39",
+        "https://github.com/sickn33/antigravity-awesome-skills/blob/main/skills/pubmed-database/SKILL.md",
+        "https://github.com/aarontaycheehsien/pubmed-search-builder/blob/main/SKILL.md",
+        "https://github.com/aarontaycheehsien/pubmed-search-builder",
+        "https://github.com/netresearch/markdown-to-pdf-skill/blob/main/skills/markdown-to-pdf/SKILL.md",
+        "https://pubmed.ncbi.nlm.nih.gov/help",
+        "https://github.com/affaan-m/ECC/blob/main/skills/scientific-db-pubmed-database/SKILL.md",
+        "https://github.com/aliceisjustplaying/claude-skill-pdf-to-markdown/blob/main/SKILL.md",
+        "https://github.com/markdown-viewer/skills/commits/main/vega/SKILL.md"
+      ]
+    },
+    {
+      "file": "paper-skills-search-9.json",
+      "query": "SKILL.md download Unpaywall",
+      "urls": [
+        "https://github.com/alwayswdc/sci-papers-downloder",
+        "https://github.com/ShaishavMaisuria/research-paper-lifecycle-skills/blob/main/skills/fetch-paper/SKILL.md",
+        "https://github.com/gnanirahulnutakki/god-skill-suite/blob/main/skills/god-dev-research/SKILL.md",
+        "https://github.com/jxtse/auto-paper-harvester",
+        "https://github.com/k-dense-ai/scientific-agent-skills/blob/main/skills/paper-lookup/SKILL.md",
+        "https://github.com/Kronzky/unpaywall/blob/main/SKILL.md",
+        "https://github.com/openags/paper-search-mcp/blob/main/claude-code/SKILL.md",
+        "https://github.com/yuan1z0825/nature-skills/blob/main/skills/nature-downloader/SKILL.md",
+        "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills/blob/main/skills/68-research-productivity-skills/unpaywall-api/SKILL.md",
+        "https://github.com/ourresearch/unpaywall-extension/blob/master/README.md",
+        "https://github.com/Agents365-ai/paper-fetch/blob/main/skills/paper-fetch/SKILL.md",
+        "https://github.com/Kronzky/unpaywall",
+        "https://github.com/sensein/agent_skills/blob/main/README.md"
+      ]
+    }
+  ],
+  "candidate_paths": 362,
+  "repositories": 116
+}

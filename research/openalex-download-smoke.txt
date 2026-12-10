@@ -1,0 +1,7 @@
+Downloaded work full text: W2626778328
+title: Attention Is All You Need
+saved: /home/q2635/wsl-workspace/zotero-cli/research/openalex-smoke-attention.pdf
+source: content_urls.pdf
+url: https://content.openalex.org/works/W2626778328.pdf
+bytes: 569417
+content-type: application/pdf

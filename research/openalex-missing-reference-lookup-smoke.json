@@ -1,0 +1,61 @@
+{
+  "rateLimit": {
+    "limit": 10000,
+    "remaining": 7494,
+    "reset": 38401,
+    "creditsUsed": 1
+  },
+  "requestUrl": "https://api.openalex.org/works?filter=openalex_id%3AW2545625743%7CW2949847915%7CW2951008357%7CW2952339051%7CW2962784628%7CW2963069010%7CW2964308564&per_page=20",
+  "meta": {
+    "count": 0,
+    "db_response_time_ms": 7,
+    "page": 1,
+    "per_page": 20,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works where openalex id is (\n    W2545625743\n    or W2949847915\n    or W2951008357\n    or W2952339051\n    or W2962784628\n    or W2963069010\n    or W2964308564\n  )",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "join": "or",
+            "filters": [
+              {
+                "column_id": "ids.openalex",
+                "value": "W2545625743"
+              },
+              {
+                "column_id": "ids.openalex",
+                "value": "W2949847915"
+              },
+              {
+                "column_id": "ids.openalex",
+                "value": "W2951008357"
+              },
+              {
+                "column_id": "ids.openalex",
+                "value": "W2952339051"
+              },
+              {
+                "column_id": "ids.openalex",
+                "value": "W2962784628"
+              },
+              {
+                "column_id": "ids.openalex",
+                "value": "W2963069010"
+              },
+              {
+                "column_id": "ids.openalex",
+                "value": "W2964308564"
+              }
+            ]
+          }
+        ]
+      },
+      "url": "/works?filter=ids.openalex:W2545625743|W2949847915|W2951008357|W2952339051|W2962784628|W2963069010|W2964308564&per_page=20"
+    },
+    "cost_usd": 0.0001
+  },
+  "results": [],
+  "group_by": []
+}
